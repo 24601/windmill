@@ -97,7 +97,7 @@ argon2 = "^0"
 retainer = "^0"
 rand = "0.8.5"
 rand_core = { version = "^0", features = ["std"] }
-magic-crypt = "^3"
+magic-crypt = "^4"
 git-version = "^0"
 rustpython-parser = { git = "https://github.com/RustPython/RustPython" }
 cron = "^0"
@@ -112,7 +112,7 @@ urlencoding = "^2"
 url = "^2"
 async-oauth2 = "^0"
 reqwest = { version = "^0", features = ["json"] }
-time = "0.3.16"
+time = "0.3.44"
 serde_urlencoded = "^0"
 tokio-tar = "^0"
 tempfile = "^3"
@@ -147,7 +147,7 @@ lazy_static = "1.4.0"
 serde_derive = "1.0.147"
 const_format = { version = "0.2", features = ["rust_1_64", "rust_1_51"] }
 dyn-iter = "0.2.0"
-rsa = "0.7.2"
+rsa = "0.9.10"
 async-stripe = { version = "0.14", features = [
     "runtime-tokio-hyper",
     "checkout",
